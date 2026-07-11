@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+*.egg
+
+# 板子上 pip 安装的包（不需要备份，可 pip install 恢复）
+.local/
+.cache/
+.pip/
+.config/
+
+# 系统/用户缓存
+.agents/
+.gnupg/
+.bash_history
+.wget-hsts
+
+# 编译产物
+build/
+bin/
+obj/
+out/
+*.o
+*.ko
+*.elf
+*.map
+
+# 大体积二进制（内核镜像等，需要时单独管理）
+vmlinuz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 密钥和临时文件
+.env
+*.log
+*.tmp

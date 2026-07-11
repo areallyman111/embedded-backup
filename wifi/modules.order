@@ -1,0 +1,3 @@
+kernel//root/aic8800/aic8800_btlpm/aic8800_btlpm.ko
+kernel//root/aic8800/aic8800_fdrv/aic8800_fdrv.ko
+kernel//root/aic8800/aic8800_bsp/aic8800_bsp.ko

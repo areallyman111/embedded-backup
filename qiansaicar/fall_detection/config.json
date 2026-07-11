@@ -1,0 +1,25 @@
+{
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "process_every_n_frames": 4,
+  "pose_print_interval_seconds": 0.0,
+  "aruco_dictionary": "DICT_4X4_50",
+  "fall_marker_ids": [30, 31, 32],
+  "marker_size_m": 0.10,
+  "tilt_threshold_deg": 60.0,
+  "fall_hold_seconds": 2.0,
+  "alert_cooldown_seconds": 5.0,
+  "camera_height_m": 0.45,
+  "low_height_threshold_m": 0.28,
+  "low_camera_y_threshold_m": 0.20,
+  "event_log_path": "fall_events.jsonl",
+  "snapshot_dir": "snapshots",
+  "alarm_wav_path": "",
+  "camera_matrix": [
+    [691.28914, 0.0, 302.12653],
+    [0.0, 690.65112, 207.48729],
+    [0.0, 0.0, 1.0]
+  ],
+  "dist_coeffs": [-0.354230, 0.162404, 0.000080, -0.000033, 0.0]
+}
